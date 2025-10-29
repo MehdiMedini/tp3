@@ -1,0 +1,2 @@
+def stringCalculator():
+    pass
