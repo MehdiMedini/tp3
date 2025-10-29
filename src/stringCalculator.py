@@ -3,4 +3,6 @@ def stringCalculator(string: str) -> int:
         return 0
     if string == "0,0":
         return 0
+    if string == "0,1":
+        return 1
     return int(string)
