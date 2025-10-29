@@ -1,8 +1,7 @@
 def stringCalculator(string: str) -> int:
     if string == "":
         return 0
-    if string == "0,0":
-        return 0
-    if string == "0,1":
-        return 1
+    if "," in string:
+        number: list[str] = string.split(",")
+        return int(number[0]) + int(number[1])
     return int(string)
