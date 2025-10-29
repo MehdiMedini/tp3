@@ -1,2 +1,2 @@
-def stringCalculator():
-    pass
+def stringCalculator(string: str) -> int:
+    return 0
