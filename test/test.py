@@ -1,3 +1,6 @@
-from src import stringCalculator
-def string_0_return_0():
-    assert stringCalculator('') == 0
+import pytest
+from src.stringCalculator import stringCalculator
+@pytest.mark.parametrize('string,expected_result', [('', 0),('0',0)])
+def test_string_return_result_expected(string, expected_result):
+    actual_result = stringCalculator(string)
+    assert expected_result == actual_result
